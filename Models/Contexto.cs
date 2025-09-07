@@ -1,4 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
+using Microsoft.Identity.Client;
 
 namespace CadastroMercenarios.Models
 {
@@ -8,7 +9,11 @@ namespace CadastroMercenarios.Models
         {
         }
 
-       
-
+        public DbSet<Mercenario> Mercenarios { get; set; }
+        public DbSet<Missao> Missoes { get; set; }
+        public DbSet<Equipamentos> Equipamentos { get; set; }
+        public DbSet<TipoArma> TipoArmas { get; set; }
+        public DbSet<Armas> Armas { get; set; }
     }
-}
+    }
+

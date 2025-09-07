@@ -1,0 +1,40 @@
+﻿@model CadastroMercenarios.Models.TipoArma
+
+@{
+    ViewData["Title"] = "Edit";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Edit</h1>
+
+<h4>TipoArma</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="IdTipoArma" />
+            <div class="form-group">
+                <label asp-for="DescricaoTipoArma" class="control-label"></label>
+                <input asp-for="DescricaoTipoArma" class="form-control" />
+                <span asp-validation-for="DescricaoTipoArma" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="QuantidadeArmas" class="control-label"></label>
+                <input asp-for="QuantidadeArmas" class="form-control" />
+                <span asp-validation-for="QuantidadeArmas" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
